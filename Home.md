@@ -14,3 +14,6 @@ Welcome to the CP3402_Learning_Journal wiki!
 - [ ] Week_09
 - [ ] Week_10
 - [ ] Week_11
+
+#Template
+
